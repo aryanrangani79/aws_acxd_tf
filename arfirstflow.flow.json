@@ -1,0 +1,106 @@
+{
+  "flowId": "arfirstflow",
+  "nodes": {
+    "46302ed8-2bc3-46ef-90a7-ac82fc9e3cb2": {
+      "nodeId": "46302ed8-2bc3-46ef-90a7-ac82fc9e3cb2",
+      "childNodes": [
+        {
+          "nodeId": "78d8c623-2274-4849-a4c3-5e9337b0195e",
+          "name": "",
+          "conditions": []
+        }
+      ],
+      "type": "basic",
+      "messages": [
+        {
+          "messageId": "59d486ed-0d77-4796-92ef-dbf07478ed6c",
+          "body": "Hello, Welcome to The Movie ticket booking system.",
+          "type": "text",
+          "skipTranslation": false,
+          "metadata": {
+            "alternatePhrasings": []
+          }
+        }
+      ],
+      "modalities": {},
+      "metadata": {
+        "stateModifications": [],
+        "name": ""
+      },
+      "canvasMetadata": {
+        "x": -856,
+        "y": -346.1666666666667,
+        "width": 240,
+        "height": 145,
+        "isMinimized": false
+      }
+    },
+    "78d8c623-2274-4849-a4c3-5e9337b0195e": {
+      "nodeId": "78d8c623-2274-4849-a4c3-5e9337b0195e",
+      "childNodes": [],
+      "type": "terminate",
+      "messages": [
+        {
+          "messageId": "4570cb8d-c108-4173-aea2-031d08916aa7",
+          "body": "Successfully Executed!!",
+          "type": "text",
+          "skipTranslation": false,
+          "metadata": {
+            "alternatePhrasings": []
+          }
+        }
+      ],
+      "modalities": {},
+      "metadata": {
+        "stateModifications": [],
+        "name": "",
+        "retainConversationState": false
+      },
+      "canvasMetadata": {
+        "x": -564,
+        "y": -358.16666666666663,
+        "width": 240,
+        "height": 134,
+        "isMinimized": false
+      }
+    },
+    "c799815e-d0f9-4303-b140-1da599935646": {
+      "nodeId": "c799815e-d0f9-4303-b140-1da599935646",
+      "childNodes": [
+        {
+          "nodeId": "46302ed8-2bc3-46ef-90a7-ac82fc9e3cb2",
+          "name": "",
+          "conditions": []
+        }
+      ],
+      "type": "start",
+      "messages": [],
+      "modalities": {},
+      "metadata": {
+        "stateModifications": [],
+        "name": ""
+      },
+      "canvasMetadata": {
+        "x": -1179.9999999999998,
+        "y": -418.66666666666663,
+        "width": 240,
+        "height": 198,
+        "isMinimized": false
+      }
+    }
+  },
+  "description": "",
+  "aiDescription": "",
+  "untrained": true,
+  "slotTypes": [],
+  "metadata": {
+    "path": "",
+    "tags": [],
+    "scopeTagsCache": {}
+  },
+  "mainLanguageCode": "en-US",
+  "languageCodes": [
+    "en-US"
+  ],
+  "mirroring": "none"
+}
